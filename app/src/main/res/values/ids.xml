@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="etInputPython" type="id" />
+    <item name="btRunPython" type="id" />
+    <item name="btClearConsole" type="id" />
+    <item name="tvOutput" type="id" />
+</resources>
