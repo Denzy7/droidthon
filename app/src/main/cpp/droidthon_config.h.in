@@ -1,0 +1,6 @@
+#ifndef _DROIDTHON_CONFIG_H
+#define _DROIDTHON_CONFIG_H
+
+#cmakedefine ANDROID_ABI "@ANDROID_ABI@"
+#cmakedefine PYTHONVER "@PYTHONVER@"
+#endif
